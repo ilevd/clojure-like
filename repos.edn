@@ -113,4 +113,7 @@
  {:url "https://github.com/RetVal/Risp" :title "Risp"}
  {:url "https://github.com/inakaegg/clove-lang" :title "Clove"}
  {:url "https://github.com/kimtg/Clojol" :title "Clojol"}
+ {:url "https://github.com/WhimsicalCode/clojurific" :title "Clojurific" :icon nil}
+ {:url "https://github.com/yosbelms/ramdascript" :title "RamdaScript"}
+ {:url "https://github.com/Vyridian/vxlisp" :title "vxlisp"}
  ]
