@@ -73,7 +73,7 @@
 (defn add-icon-avatar [{icon :icon {avatar-url :avatar_url} :organization :as repo}]
   (assoc repo :icon-avatar
               (cond
-                icon icon
+                (contains? repo :icon) icon
                 (and avatar-url (uploaded-image? avatar-url)) (add-image-size avatar-url))))
 
 

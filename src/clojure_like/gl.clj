@@ -101,8 +101,9 @@
 (defn add-image-size [url] (utils/add-query-param url "width" conf/icon-size))
 
 (defn add-icon-avatar [{icon :icon {avatar-url :avatar_url} :organization :as repo}]
-  (assoc repo :icon-avatar (cond icon icon
-                                 avatar-url (add-image-size avatar-url))))
+  (assoc repo :icon-avatar (cond
+                             (contains? repo :icon) icon
+                             avatar-url (add-image-size avatar-url))))
 
 
 (defn get-repo-info [{:keys [url] :as repo}]
