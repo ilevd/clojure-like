@@ -116,4 +116,6 @@
  {:url "https://github.com/WhimsicalCode/clojurific" :title "Clojurific" :icon nil}
  {:url "https://github.com/yosbelms/ramdascript" :title "RamdaScript"}
  {:url "https://github.com/Vyridian/vxlisp" :title "vxlisp"}
+ {:url "https://github.com/lukas-krecan/cloffle" :title "Cloffle"}
+ {:url "https://github.com/playplisp/plisp" :title "p'lisp"}
  ]
