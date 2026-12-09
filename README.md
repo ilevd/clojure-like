@@ -2,7 +2,7 @@
 
 List of Clojure-inspired programming languages, including ports, dialects, compilers, environments etc.
 
-Updated on: **08 Dec 2026**<br>
+Updated on: **09 Dec 2026**<br>
 Total: **119**
 
 ## 🔥 Trending
@@ -11,33 +11,33 @@ Top-starred over the last 2 months
 
 |Icon | Name | Stars added|
 |:---:|---|---|
-|<img src='https://avatars.githubusercontent.com/u/291164152?v=4&s=30' height='30'> | **[Jolt](https://github.com/jolt-lang/jolt "Last push: Dec 2026")** [🔗](https://jolt-lang.net/ "Homepage") | ➕ 127⭐|
+|<img src='https://avatars.githubusercontent.com/u/291164152?v=4&s=30' height='30'> | **[Jolt](https://github.com/jolt-lang/jolt "Last push: Dec 2026")** [🔗](https://jolt-lang.net/ "Homepage") | ➕ 122⭐|
 |<img src='https://avatars.githubusercontent.com/u/39967382?v=4&s=30' height='30'> | **[jank](https://github.com/jank-lang/jank "Last push: Dec 2026")** [🔗](https://jank-lang.org "Homepage") | ➕ 87⭐|
-| | **[clojurust](https://github.com/csm/clojurust "Last push: Dec 2026")** [🔗](https://clj.rs "Homepage") | ➕ 71⭐|
-|<img src='https://avatars.githubusercontent.com/u/20434801?v=4&s=30' height='30'> | **[Carp](https://github.com/carp-lang/Carp "Last push: Nov 2026")** | ➕ 66⭐|
-|<img src='https://avatars.githubusercontent.com/u/45798268?v=4&s=30' height='30'> | **[Janet](https://github.com/janet-lang/janet "Last push: Dec 2026")** [🔗](https://janet-lang.org "Homepage") | ➕ 60⭐|
-| | [mal](https://github.com/kanaka/mal "Last push: Oct 2025") | ➕ 41⭐|
-|<img src='https://avatars.githubusercontent.com/u/64927540?v=4&s=30' height='30'> | **[babashka](https://github.com/babashka/babashka "Last push: Dec 2026")** [🔗](https://babashka.org "Homepage") | ➕ 40⭐|
-|<img src='https://avatars.githubusercontent.com/u/111184425?v=4&s=30' height='30'> | **[Squint](https://github.com/squint-cljs/squint "Last push: Dec 2026")** [🔗](https://squint-cljs.github.io/squint "Homepage") | ➕ 34⭐|
-|<img src='https://avatars.githubusercontent.com/u/317875?v=4&s=30' height='30'> | **[Clojure](https://github.com/clojure/clojure "Last push: Dec 2026")** [🔗](https://clojure.org "Homepage") | ➕ 28⭐|
-|<img src='https://raw.githubusercontent.com/baku89/glisp/refs/heads/main/site/lang/.vuepress/public/logo.svg' height='30'> | **[Glisp](https://github.com/baku89/glisp "Last push: Dec 2026")** [🔗](https://glisp.app "Homepage") | ➕ 21⭐|
+| | **[clojurust](https://github.com/csm/clojurust "Last push: Dec 2026")** [🔗](https://clj.rs "Homepage") | ➕ 72⭐|
+|<img src='https://avatars.githubusercontent.com/u/20434801?v=4&s=30' height='30'> | **[Carp](https://github.com/carp-lang/Carp "Last push: Nov 2026")** | ➕ 64⭐|
+|<img src='https://avatars.githubusercontent.com/u/45798268?v=4&s=30' height='30'> | **[Janet](https://github.com/janet-lang/janet "Last push: Dec 2026")** [🔗](https://janet-lang.org "Homepage") | ➕ 57⭐|
+|<img src='https://avatars.githubusercontent.com/u/64927540?v=4&s=30' height='30'> | **[babashka](https://github.com/babashka/babashka "Last push: Dec 2026")** [🔗](https://babashka.org "Homepage") | ➕ 39⭐|
+| | [mal](https://github.com/kanaka/mal "Last push: Oct 2025") | ➕ 38⭐|
+|<img src='https://avatars.githubusercontent.com/u/111184425?v=4&s=30' height='30'> | **[Squint](https://github.com/squint-cljs/squint "Last push: Dec 2026")** [🔗](https://squint-cljs.github.io/squint "Homepage") | ➕ 33⭐|
+|<img src='https://avatars.githubusercontent.com/u/317875?v=4&s=30' height='30'> | **[Clojure](https://github.com/clojure/clojure "Last push: Dec 2026")** [🔗](https://clojure.org "Homepage") | ➕ 25⭐|
+|<img src='https://raw.githubusercontent.com/baku89/glisp/refs/heads/main/site/lang/.vuepress/public/logo.svg' height='30'> | **[Glisp](https://github.com/baku89/glisp "Last push: Dec 2026")** [🔗](https://glisp.app "Homepage") | ➕ 22⭐|
 <details><summary>Show more</summary>
 
 |Icon | Name | Stars added|
 |:---:|---|---|
 | | **[Clojol](https://github.com/kimtg/Clojol "Last push: Dec 2026")** | ➕ 21⭐|
 |<img src='https://raw.githubusercontent.com/nooga/let-go/refs/heads/main/meta/logo.svg' height='30'> | **[let-go](https://github.com/nooga/let-go "Last push: Dec 2026")** [🔗](https://nooga.github.io/let-go "Homepage") | ➕ 19⭐|
-|<img src='https://fennel-lang.org/logo.svg' height='30'> | **[Fennel](https://github.com/bakpakin/Fennel "Last push: Feb 2026")** [**↗**](https://git.sr.ht/~technomancy/fennel "Additional link") [🔗](https://fennel-lang.org "Homepage") | ➕ 14⭐|
-|<img src='https://github.com/babashka/sci/blob/master/logo/icon.png?raw=true' height='30'> | **[SCI](https://github.com/babashka/sci "Last push: Dec 2026")** | ➕ 12⭐|
+|<img src='https://github.com/babashka/sci/blob/master/logo/icon.png?raw=true' height='30'> | **[SCI](https://github.com/babashka/sci "Last push: Dec 2026")** | ➕ 14⭐|
+|<img src='https://fennel-lang.org/logo.svg' height='30'> | **[Fennel](https://github.com/bakpakin/Fennel "Last push: Feb 2026")** [**↗**](https://git.sr.ht/~technomancy/fennel "Additional link") [🔗](https://fennel-lang.org "Homepage") | ➕ 13⭐|
 |<img src='https://avatars.githubusercontent.com/u/118750727?v=4&s=30' height='30'> | **[Glojure](https://github.com/glojurelang/glojure "Last push: Dec 2026")** | ➕ 12⭐|
 |<img src='https://avatars.githubusercontent.com/u/258518764?v=4&s=30' height='30'> | **[ClojureWasm](https://github.com/clojurewasm/ClojureWasm "Last push: Dec 2026")** | ➕ 11⭐|
 | | **[Cream](https://github.com/borkdude/cream "Last push: Nov 2026")** | ➕ 11⭐|
 |<img src='https://avatars.githubusercontent.com/u/4141508?v=4&s=30' height='30'> | **[Hy](https://github.com/hylang/hy "Last push: Nov 2026")** [🔗](http://hylang.org "Homepage") | ➕ 10⭐|
 | | **[ClojureDart](https://github.com/Tensegritics/ClojureDart "Last push: Nov 2026")** | ➕ 10⭐|
 |<img src='https://avatars.githubusercontent.com/u/66460534?v=4&s=30' height='30'> | **[Phel](https://github.com/phel-lang/phel-lang "Last push: Dec 2026")** [🔗](https://phel-lang.org "Homepage") | ➕ 10⭐|
-|<img src='https://avatars.githubusercontent.com/u/317875?v=4&s=30' height='30'> | **[ClojureCLR](https://github.com/clojure/clojure-clr "Last push: Nov 2026")** | ➕ 9⭐|
 |<img src='https://avatars.githubusercontent.com/u/254166641?v=4&s=30' height='30'> | **[Sheaf](https://github.com/sheaf-lang/sheaf "Last push: Dec 2026")** [🔗](https://www.sheaf-lang.org "Homepage") | ➕ 9⭐|
 | | **[zygomys](https://github.com/glycerine/zygomys "Last push: Oct 2026")** [🔗](https://github.com/glycerine/zygomys/wiki "Homepage") | ➕ 8⭐|
+|<img src='https://avatars.githubusercontent.com/u/317875?v=4&s=30' height='30'> | **[ClojureCLR](https://github.com/clojure/clojure-clr "Last push: Nov 2026")** | ➕ 8⭐|
 | | [Ferret](https://github.com/nakkaya/ferret "Last push: Aug 2022") [🔗](https://ferret-lang.org "Homepage") | ➕ 6⭐|
 |<img src='https://avatars.githubusercontent.com/u/111184425?v=4&s=30' height='30'> | **[Cherry](https://github.com/squint-cljs/cherry "Last push: Nov 2026")** [🔗](https://squint-cljs.github.io/cherry "Homepage") | ➕ 6⭐|
 | | **[Cljbang](https://github.com/borkdude/cljbang.el "Last push: Oct 2026")** | ➕ 6⭐|
@@ -55,11 +55,11 @@ Top-starred over the last 2 months
 |<img src='https://avatars.githubusercontent.com/u/111184425?v=4&s=30' height='30'> | **[Choq](https://github.com/squint-cljs/choq "Last push: Aug 2026")** | ➕ 2⭐|
 | | **[Swish](https://github.com/infiniteNIL/swish "Last push: Sep 2026")** | ➕ 2⭐|
 |<img src='https://avatars.githubusercontent.com/u/361107162?v=4&s=30' height='30'> | **[p'lisp](https://github.com/playplisp/plisp "Last push: Dec 2026")** [🔗](https://playplisp.com "Homepage") | ➕ 2⭐|
-|<img src='https://raw.githubusercontent.com/clojure/clojurescript/refs/heads/master/resources/cljs-logo.svg' height='30'> | **[ClojureScript](https://github.com/clojure/clojurescript "Last push: Dec 2026")** | ➕ 1⭐|
 |<img src='https://avatars.githubusercontent.com/u/8031566?v=4&s=30' height='30'> | [Arcadia](https://github.com/arcadia-unity/Arcadia "Last push: Feb 2023") [🔗](http://arcadia-unity.github.io/ "Homepage") | ➕ 1⭐|
 | | [Rhine](https://github.com/artagnon/rhine-ml "Last push: Mar 2015") | ➕ 1⭐|
 | | [ki](https://github.com/lantiga/ki "Last push: May 2018") [🔗](ki-lang.org "Homepage") | ➕ 1⭐|
 | | **[Cloture](https://github.com/ruricolist/cloture "Last push: Nov 2026")** | ➕ 1⭐|
+| | [Liz](https://github.com/dundalek/liz "Last push: Oct 2021") | ➕ 1⭐|
 | | [llr](https://github.com/dirkschumacher/llr "Last push: Dec 2021") | ➕ 1⭐|
 | | [Glojure](https://github.com/venantius/glojure "Last push: Apr 2017") | ➕ 1⭐|
 | | [Rustly](https://github.com/timothypratley/rustly "Last push: Mar 2020") | ➕ 1⭐|
@@ -82,28 +82,28 @@ Most contributed to the default branch over the last 2 months
 |:---:|---|---|
 |<img src='https://avatars.githubusercontent.com/u/291164152?v=4&s=30' height='30'> | **[Jolt](https://github.com/jolt-lang/jolt "Last push: Dec 2026")** [🔗](https://jolt-lang.net/ "Homepage") | ➕ 3k commits|
 |<img src='https://raw.githubusercontent.com/baku89/glisp/refs/heads/main/site/lang/.vuepress/public/logo.svg' height='30'> | **[Glisp](https://github.com/baku89/glisp "Last push: Dec 2026")** [🔗](https://glisp.app "Homepage") | ➕ 426 commits|
-|<img src='https://avatars.githubusercontent.com/u/258518764?v=4&s=30' height='30'> | **[ClojureWasm](https://github.com/clojurewasm/ClojureWasm "Last push: Dec 2026")** | ➕ 363 commits|
-| | **[Clojurific](https://github.com/WhimsicalCode/clojurific "Last push: Dec 2026")** | ➕ 322 commits|
-|<img src='https://avatars.githubusercontent.com/u/66460534?v=4&s=30' height='30'> | **[Phel](https://github.com/phel-lang/phel-lang "Last push: Dec 2026")** [🔗](https://phel-lang.org "Homepage") | ➕ 306 commits|
+|<img src='https://avatars.githubusercontent.com/u/258518764?v=4&s=30' height='30'> | **[ClojureWasm](https://github.com/clojurewasm/ClojureWasm "Last push: Dec 2026")** | ➕ 327 commits|
+| | **[Clojurific](https://github.com/WhimsicalCode/clojurific "Last push: Dec 2026")** | ➕ 317 commits|
+|<img src='https://avatars.githubusercontent.com/u/66460534?v=4&s=30' height='30'> | **[Phel](https://github.com/phel-lang/phel-lang "Last push: Dec 2026")** [🔗](https://phel-lang.org "Homepage") | ➕ 299 commits|
 | | **[clojurust](https://github.com/csm/clojurust "Last push: Dec 2026")** [🔗](https://clj.rs "Homepage") | ➕ 253 commits|
-|<img src='https://avatars.githubusercontent.com/u/64927540?v=4&s=30' height='30'> | **[babashka](https://github.com/babashka/babashka "Last push: Dec 2026")** [🔗](https://babashka.org "Homepage") | ➕ 162 commits|
-|<img src='https://avatars.githubusercontent.com/u/39967382?v=4&s=30' height='30'> | **[jank](https://github.com/jank-lang/jank "Last push: Dec 2026")** [🔗](https://jank-lang.org "Homepage") | ➕ 117 commits|
-|<img src='https://raw.githubusercontent.com/nooga/let-go/refs/heads/main/meta/logo.svg' height='30'> | **[let-go](https://github.com/nooga/let-go "Last push: Dec 2026")** [🔗](https://nooga.github.io/let-go "Homepage") | ➕ 96 commits|
+|<img src='https://avatars.githubusercontent.com/u/64927540?v=4&s=30' height='30'> | **[babashka](https://github.com/babashka/babashka "Last push: Dec 2026")** [🔗](https://babashka.org "Homepage") | ➕ 165 commits|
+|<img src='https://avatars.githubusercontent.com/u/39967382?v=4&s=30' height='30'> | **[jank](https://github.com/jank-lang/jank "Last push: Dec 2026")** [🔗](https://jank-lang.org "Homepage") | ➕ 110 commits|
+|<img src='https://raw.githubusercontent.com/nooga/let-go/refs/heads/main/meta/logo.svg' height='30'> | **[let-go](https://github.com/nooga/let-go "Last push: Dec 2026")** [🔗](https://nooga.github.io/let-go "Homepage") | ➕ 95 commits|
 | | **[Clojol](https://github.com/kimtg/Clojol "Last push: Dec 2026")** | ➕ 88 commits|
 <details><summary>Show more</summary>
 
 |Icon | Name | New commits|
 |:---:|---|---|
 |<img src='https://avatars.githubusercontent.com/u/317875?v=4&s=30' height='30'> | **[Clojure](https://github.com/clojure/clojure "Last push: Dec 2026")** [🔗](https://clojure.org "Homepage") | ➕ 84 commits|
-|<img src='https://avatars.githubusercontent.com/u/317875?v=4&s=30' height='30'> | **[ClojureCLR](https://github.com/clojure/clojure-clr "Last push: Nov 2026")** | ➕ 84 commits|
-|<img src='https://avatars.githubusercontent.com/u/111184425?v=4&s=30' height='30'> | **[Squint](https://github.com/squint-cljs/squint "Last push: Dec 2026")** [🔗](https://squint-cljs.github.io/squint "Homepage") | ➕ 72 commits|
-|<img src='https://github.com/babashka/sci/blob/master/logo/icon.png?raw=true' height='30'> | **[SCI](https://github.com/babashka/sci "Last push: Dec 2026")** | ➕ 71 commits|
-|<img src='https://avatars.githubusercontent.com/u/45798268?v=4&s=30' height='30'> | **[Janet](https://github.com/janet-lang/janet "Last push: Dec 2026")** [🔗](https://janet-lang.org "Homepage") | ➕ 70 commits|
-|<img src='https://avatars.githubusercontent.com/u/254166641?v=4&s=30' height='30'> | **[Sheaf](https://github.com/sheaf-lang/sheaf "Last push: Dec 2026")** [🔗](https://www.sheaf-lang.org "Homepage") | ➕ 40 commits|
-|<img src='https://raw.githubusercontent.com/rcarmo/go-joker/refs/heads/master/docs/icon-256.png' height='30'> | **[go-joker](https://github.com/rcarmo/go-joker "Last push: Dec 2026")** [🔗](https://rcarmo.github.io/projects/go-joker/ "Homepage") | ➕ 35 commits|
+|<img src='https://avatars.githubusercontent.com/u/317875?v=4&s=30' height='30'> | **[ClojureCLR](https://github.com/clojure/clojure-clr "Last push: Nov 2026")** | ➕ 79 commits|
+|<img src='https://github.com/babashka/sci/blob/master/logo/icon.png?raw=true' height='30'> | **[SCI](https://github.com/babashka/sci "Last push: Dec 2026")** | ➕ 72 commits|
+|<img src='https://avatars.githubusercontent.com/u/111184425?v=4&s=30' height='30'> | **[Squint](https://github.com/squint-cljs/squint "Last push: Dec 2026")** [🔗](https://squint-cljs.github.io/squint "Homepage") | ➕ 70 commits|
+|<img src='https://avatars.githubusercontent.com/u/45798268?v=4&s=30' height='30'> | **[Janet](https://github.com/janet-lang/janet "Last push: Dec 2026")** [🔗](https://janet-lang.org "Homepage") | ➕ 68 commits|
+|<img src='https://avatars.githubusercontent.com/u/118750727?v=4&s=30' height='30'> | **[Glojure](https://github.com/glojurelang/glojure "Last push: Dec 2026")** | ➕ 44 commits|
+|<img src='https://avatars.githubusercontent.com/u/254166641?v=4&s=30' height='30'> | **[Sheaf](https://github.com/sheaf-lang/sheaf "Last push: Dec 2026")** [🔗](https://www.sheaf-lang.org "Homepage") | ➕ 39 commits|
+|<img src='https://raw.githubusercontent.com/rcarmo/go-joker/refs/heads/master/docs/icon-256.png' height='30'> | **[go-joker](https://github.com/rcarmo/go-joker "Last push: Dec 2026")** [🔗](https://rcarmo.github.io/projects/go-joker/ "Homepage") | ➕ 34 commits|
 |<img src='https://avatars.githubusercontent.com/u/12238120?v=4&s=30' height='30'> | **[Lux](https://github.com/LuxLang/lux "Last push: Dec 2026")** | ➕ 26 commits|
-|<img src='https://avatars.githubusercontent.com/u/118750727?v=4&s=30' height='30'> | **[Glojure](https://github.com/glojurelang/glojure "Last push: Dec 2026")** | ➕ 26 commits|
-|<img src='https://avatars.githubusercontent.com/u/259143563?v=4&s=30' height='30'> | **[Gloat](https://github.com/gloathub/gloat "Last push: Dec 2026")** | ➕ 21 commits|
+|<img src='https://avatars.githubusercontent.com/u/259143563?v=4&s=30' height='30'> | **[Gloat](https://github.com/gloathub/gloat "Last push: Dec 2026")** | ➕ 24 commits|
 |<img src='https://github.com/jlangch/venice/blob/master/doc/logo/logo.png?raw=true' height='30'> | **[Venice](https://github.com/jlangch/venice "Last push: Nov 2026")** | ➕ 18 commits|
 |<img src='https://avatars.githubusercontent.com/u/361107162?v=4&s=30' height='30'> | **[p'lisp](https://github.com/playplisp/plisp "Last push: Dec 2026")** [🔗](https://playplisp.com "Homepage") | ➕ 16 commits|
 | | **[Cloture](https://github.com/ruricolist/cloture "Last push: Nov 2026")** | ➕ 15 commits|
@@ -117,10 +117,9 @@ Most contributed to the default branch over the last 2 months
 | | **[Cream](https://github.com/borkdude/cream "Last push: Nov 2026")** | ➕ 8 commits|
 | | **[Basilisp](https://github.com/basilisp-lang/basilisp "Last push: Nov 2026")** [🔗](https://docs.basilisp.org "Homepage") | ➕ 7 commits|
 | | **[Lokke](https://github.com/lokke-org/lokke "Last push: Nov 2026")** | ➕ 7 commits|
-| | **[ClojureDart](https://github.com/Tensegritics/ClojureDart "Last push: Nov 2026")** | ➕ 6 commits|
 |<img src='https://avatars.githubusercontent.com/u/27637118?v=4&s=30' height='30'> | **[Clojerl](https://github.com/clojerl/clojerl "Last push: Nov 2026")** [🔗](http://try.clojerl.io/ "Homepage") | ➕ 5 commits|
+| | **[ClojureDart](https://github.com/Tensegritics/ClojureDart "Last push: Nov 2026")** | ➕ 4 commits|
 | | **[Bridje](https://github.com/bridje/bridje "Last push: Nov 2026")** | ➕ 4 commits|
-| | **[ClojureElisp](https://github.com/BuddhiLW/clojure-elisp "Last push: Oct 2026")** [🔗](https://cljdoc.org/d/io.github.buddhilw/clojure-elisp "Homepage") | ➕ 4 commits|
 | | **[uclj](https://github.com/erdos/uclj "Last push: Dec 2026")** | ➕ 3 commits|
 | | **[Cljbang](https://github.com/borkdude/cljbang.el "Last push: Oct 2026")** | ➕ 2 commits|
 | | **[zygomys](https://github.com/glycerine/zygomys "Last push: Oct 2026")** [🔗](https://github.com/glycerine/zygomys/wiki "Homepage") | ➕ 1 commits|
@@ -209,7 +208,7 @@ Most recently created over the past year
 | | [Joxa](https://github.com/joxa/joxa "Last push: Jan 2020") | A Modern Lisp for the Erlang VM | Erlang | 472⭐|
 |<img src='https://avatars.githubusercontent.com/u/291164152?v=4&s=30' height='30'> | **[Jolt](https://github.com/jolt-lang/jolt "Last push: Dec 2026")** [🔗](https://jolt-lang.net/ "Homepage") | A Clojure compiler implemented on top of Chez Scheme | Scheme | 443⭐|
 | | **[Cloture](https://github.com/ruricolist/cloture "Last push: Nov 2026")** | Clojure in Common Lisp | Common Lisp | 403⭐|
-| | [Liz](https://github.com/dundalek/liz "Last push: Oct 2021") | Lisp-flavored general-purpose programming language (based on Zig) | Clojure | 293⭐|
+| | [Liz](https://github.com/dundalek/liz "Last push: Oct 2021") | Lisp-flavored general-purpose programming language (based on Zig) | Clojure | 294⭐|
 |<img src='https://avatars.githubusercontent.com/u/122226280?v=4&s=30' height='30'> | [Kalai](https://github.com/kalai-transpiler/kalai "Last push: Jul 2023") | A source-to-source transpiler to convert Clojure to multiple target languages (Rust, C++, Java, ...) | Clojure | 249⭐|
 | | [clojure-objc](https://github.com/galdolber/clojure-objc "Last push: Jul 2015") | Clojure for objc | Java | 245⭐|
 | | [LispSyntax.jl](https://github.com/swadey/LispSyntax.jl "Last push: Feb 2024") | lisp-like syntax in julia | Julia | 236⭐|
@@ -225,7 +224,7 @@ Most recently created over the past year
 | | **[uclj](https://github.com/erdos/uclj "Last push: Dec 2026")** | Small, quick, native Clojure interpreter | Clojure | 154⭐|
 | | [Clojurescript-Lua](https://github.com/raph-amiard/clojurescript-lua "Last push: Mar 2018") | Clojurescript running on lua ! In construction | Clojure | 151⭐|
 | | **[clojure-clr-next](https://github.com/dmiller/clojure-clr-next "Last push: Nov 2026")** | Next generation of ClojureCLR under development. | F# | 143⭐|
-| | **[clojurust](https://github.com/csm/clojurust "Last push: Dec 2026")** [🔗](https://clj.rs "Homepage") | A Clojure dialect | Rust | 137⭐|
+| | **[clojurust](https://github.com/csm/clojurust "Last push: Dec 2026")** [🔗](https://clj.rs "Homepage") | A Clojure dialect | Rust | 138⭐|
 | | [Cormorant](https://github.com/austinzheng/Cormorant "Last push: May 2017") | Clojure(ish) interpreter in Swift | Swift | 133⭐|
 | | [RamdaScript](https://github.com/yosbelms/ramdascript "Last push: Jan 2018") [🔗](https://yosbelms.github.io/ramdascript/ "Homepage") | :ram: Lisp that compiles to JavaScript in the Ramda way | JavaScript | 131⭐|
 | | **[Lithium](https://github.com/nathell/lithium "Last push: Sep 2026")** | Clojure-based x86 assembler and toy Lisp compiler | Clojure | 126⭐|
