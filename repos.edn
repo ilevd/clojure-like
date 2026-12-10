@@ -118,4 +118,6 @@
  {:url "https://github.com/Vyridian/vxlisp" :title "vxlisp"}
  {:url "https://github.com/lukas-krecan/cloffle" :title "Cloffle"}
  {:url "https://github.com/playplisp/plisp" :title "p'lisp"}
+ {:url "https://github.com/nasser/magic" :title "MAGIC"}
+ {:url "https://github.com/flybot-sg/magic" :title "MAGIC" :icon nil}
  ]
