@@ -120,4 +120,6 @@
  {:url "https://github.com/playplisp/plisp" :title "p'lisp"}
  {:url "https://github.com/nasser/magic" :title "MAGIC"}
  {:url "https://github.com/flybot-sg/magic" :title "MAGIC" :icon nil}
+ {:url "https://github.com/Convex-Dev/convex" :title "Convex"}
+ {:url "https://github.com/RiccardoSottini/AffrescoUI" :title "AffrescoUI" :icon "https://raw.githubusercontent.com/RiccardoSottini/AffrescoUI/refs/heads/master/brand/affrescoui-mark.svg"}
  ]
