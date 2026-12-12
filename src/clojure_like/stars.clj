@@ -35,8 +35,9 @@
               (not= (.toLocalDate (utils/parse-date (last dates)))
                     (.toLocalDate (utils/now-date))))
       (let [new-repos (->> repos-info
-                           (mapv (fn [{:keys [url stargazers_count]}]
-                                   (let [stars     (get repos url)
+                           (mapv (fn [{:keys [url old-url stargazers_count]}]
+                                   (let [stars     (or (repos url)
+                                                       (repos old-url))
                                          new-stars (->> (concat stars
                                                                 (when (< (count stars) (count dates))
                                                                   (repeat (- (count dates) (count stars)) nil))
@@ -68,8 +69,9 @@
     (if-let [[index amount unit label] (find-period stat)]
       (let [repos-prev       (update-vals repos #(get % index))
             repos-info-stars (->> repos-info
-                                  (map (fn [{:keys [url stargazers_count created_at] :as repo}]
-                                         (let [prev-stars-count (repos-prev url)
+                                  (map (fn [{:keys [url old-url stargazers_count created_at] :as repo}]
+                                         (let [prev-stars-count (or (repos-prev url)
+                                                                    (repos-prev old-url))
                                                new-stars        (cond
                                                                   prev-stars-count (- stargazers_count prev-stars-count)
 
