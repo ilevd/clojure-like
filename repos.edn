@@ -8,7 +8,7 @@
  {:url "https://github.com/venantius/glojure" :title "Glojure"}
  {:url "https://github.com/pixie-lang/pixie" :title "Pixie"}
  {:url "https://github.com/Tensegritics/ClojureDart" :title "ClojureDart"}
- {:url "https://github.com/jank-lang/jank" :title "jank"}
+ {:url "https://github.com/clojurenative/clojurenative" :old-url "https://github.com/jank-lang/jank" :title "ClojureNative"}
  {:url "https://github.com/nakkaya/ferret" :title "Ferret"}
  {:url "https://github.com/schani/clojurec" :title "ClojureC"}
  {:url "https://github.com/janet-lang/janet" :title "Janet"}
