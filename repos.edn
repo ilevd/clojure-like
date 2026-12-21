@@ -123,4 +123,6 @@
  {:url "https://github.com/Convex-Dev/convex" :title "Convex"}
  {:url "https://github.com/RiccardoSottini/AffrescoUI" :title "AffrescoUI" :icon "https://raw.githubusercontent.com/RiccardoSottini/AffrescoUI/refs/heads/master/brand/affrescoui-mark.svg"}
  {:url "https://github.com/tytrdev/cljrs" :title "cljrs"}
+ {:url "https://github.com/babashka/scittle" :title "Scittle" :icon nil}
+ {:url "https://github.com/BetterThanTomorrow/joyride" :title "Joyride" :icon nil}
  ]
