@@ -125,4 +125,5 @@
  {:url "https://github.com/tytrdev/cljrs" :title "cljrs"}
  {:url "https://github.com/babashka/scittle" :title "Scittle" :icon nil}
  {:url "https://github.com/BetterThanTomorrow/joyride" :title "Joyride" :icon nil}
+ {:url "https://github.com/kvist-lang/kvist" :title "Kvist" :icon "https://raw.githubusercontent.com/kvist-lang/kvist/main/kvist.png"}
  ]
