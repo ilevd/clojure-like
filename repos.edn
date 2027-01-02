@@ -1,6 +1,6 @@
 [
  {:url "https://github.com/clojure/clojure" :title "Clojure"}
- {:url "https://github.com/clojure/clojurescript" :title "ClojureScript" :icon "https://raw.githubusercontent.com/clojure/clojurescript/refs/heads/master/resources/cljs-logo.svg"}
+ {:url "https://github.com/clojure/clojurescript" :title "ClojureScript" :icon "https://raw.githubusercontent.com/clojure/clojurescript/refs/heads/master/resources/cljs-logo.svg" :homepage "https://clojurescript.org"}
  {:url "https://github.com/clojure/clojure-clr" :title "ClojureCLR"}
  {:url "https://github.com/dmiller/clojure-clr-next" :title "clojure-clr-next"}
  {:url "https://github.com/clojure-rs/ClojureRS" :title "ClojureRS"}
@@ -126,4 +126,10 @@
  {:url "https://github.com/babashka/scittle" :title "Scittle" :icon nil}
  {:url "https://github.com/BetterThanTomorrow/joyride" :title "Joyride" :icon nil}
  {:url "https://github.com/kvist-lang/kvist" :title "Kvist" :icon "https://raw.githubusercontent.com/kvist-lang/kvist/main/kvist.png"}
+ {:url "https://github.com/aemoncannon/las3r" :title "Las3r"}
+ {:url "https://github.com/Michieljoris/wajure" :title "wajure"}
+ {:url "https://github.com/MarioJim/miniclj" :title "miniclj"}
+ {:url "https://github.com/maxinteger/pocket-lisp" :title "Pocket lisp"}
+ {:url "https://github.com/stirfoo/sxp" :title "sxp"}
+ {:url "https://github.com/leinonen/golisp-language" :title "GoLisp" :homepage "https://golisp.com"}
  ]
